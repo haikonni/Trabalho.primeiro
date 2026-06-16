@@ -9,7 +9,7 @@ while True:
     opcao = input("Escolha uma opção:")
     if opcao == "1": 
         print("Cadastrando livro...")
-        codigo = len(livro) + 1
+        codigo = len(livros) + 1
         nome = input("Digite o nome do livro:")
         Autor = input("Nome do Autor:")
         print("Cadastrado com sucesso!")
@@ -38,7 +38,7 @@ while True:
         for livro in livros:
             if livro['codigo'] == codigo_desejado:
                 if livro['disponivel'] == True:
-                    livro['disponivel'] == False
+                    livro['disponivel'] = False
                     print("Livro emprestado com sucesso!!")
                 else:
                     print("Livro indisponivel")
@@ -47,7 +47,7 @@ while True:
         for livro in livros:
             if livro['codigo'] == codigo_desejado:
                 if livro['disponivel'] == False:
-                    livro['disponivel'] == True
+                    livro['disponivel'] = True
                     print("Livro devolvido com sucesso!")
                 else:
                     print("Esse livro já foi devolvido")
